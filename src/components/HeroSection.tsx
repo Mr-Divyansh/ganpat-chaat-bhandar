@@ -83,7 +83,7 @@ export function HeroSection({
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="text-xs sm:text-sm font-medium text-[#E9CFA0] tracking-wide flex flex-wrap items-center gap-x-2.5 gap-y-1"
           >
-            <span className="font-semibold text-[#D4A359]">बन्नादेवी, अलीगढ़ · GT Road</span>
+            <span className="font-semibold text-[#D4A359]">बन्नादेवी, अलीगढ़</span>
             <span aria-hidden="true" className="text-[#FAF2E3]/35">|</span>
             <span className="text-[#FAF2E3]/80">{RESTAURANT_INFO.regionLabel}</span>
           </motion.p>
@@ -127,7 +127,7 @@ export function HeroSection({
             transition={{ duration: 0.55, delay: 0.32, ease: [0.16, 1, 0.3, 1] }}
             className="mt-5 text-base sm:text-[18px] leading-relaxed text-[#FAF2E3]/88 max-w-[48ch]"
           >
-            Hot tawa tikki, chilled mint pani &amp; plates finished to order.
+            Explore a sample digital menu and restaurant website concept.
           </motion.p>
 
           <motion.div
@@ -152,7 +152,7 @@ export function HeroSection({
               onClick={onDiscoverStory}
               className="inline-flex items-center justify-center h-12 px-6 border border-[#FAF2E3]/38 bg-[#171310]/35 text-[#FAF2E3] text-sm font-medium tracking-wide hover:border-[#D4A359] hover:text-[#E9CFA0] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-2 focus-visible:outline-[#D9531E] focus-visible:outline-offset-2"
             >
-              Read Our Story
+              About This Demo
             </motion.button>
           </motion.div>
         </div>
