@@ -24,13 +24,12 @@ export function SpecialitiesSection({
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16 pb-6 border-b border-[#FAF2E3]/14">
           <div className="max-w-2xl">
             <h2 className="font-display text-[clamp(2.2rem,4.3vw,3.55rem)] font-medium leading-[1.05] tracking-[-0.02em] text-[#FAF2E3] text-balance">
-              Plates People{' '}
-              <span className="italic text-[#D9531E]">Order First.</span>
+              Menu{' '}
+              <span className="italic text-[#D9531E]">Highlights.</span>
             </h2>
           </div>
           <p className="text-sm leading-relaxed text-[#FAF2E3]/72 max-w-sm">
-            Six staples from the chaat counter, iron tawa, and momos steamer —
-            plated hot when you ask.
+            A selection of sample menu items to demonstrate the interactive browsing experience.
           </p>
         </div>
 
