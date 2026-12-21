@@ -1,13 +1,38 @@
 # Ganpat Chaat Bhandar — Website Demo
 
-A responsive restaurant website concept created by **API Devs** to demonstrate a possible digital menu and customer-facing web experience for Ganpat Chaat Bhandar, Bannadevi, Aligarh.
+A responsive restaurant website concept by **API Devs**, created to demonstrate a possible digital menu and customer-facing web experience for Ganpat Chaat Bhandar.
 
-> **Demo notice:** This is an independent, unofficial concept. It is not the restaurant's approved or official website. Restaurant ownership/management has not approved the content in this demo.
+> **Demo notice:** This is an independent, unofficial concept. It is not the restaurant's approved or official website. Menu details, prices, business information and imagery require review and approval from the restaurant owner or an authorized manager before any official launch.
 
 ## Live preview
 
-- Production: https://ganpat-chaat-bhandar.vercel.app
-- Source: https://github.com/Mr-Divyansh/ganpat-chaat-bhandar
+- **Website:** https://ganpat-chaat-bhandar.vercel.app
+- **Repository:** https://github.com/Mr-Divyansh/ganpat-chaat-bhandar
+- **Social preview image:** https://ganpat-chaat-bhandar.vercel.app/og-image.png
+
+## Link sharing preview
+
+The site includes Open Graph and Twitter Card metadata so supported messaging and social platforms can display a preview image, title and description when the URL is shared.
+
+- Preview image: `public/og-image.png` (1200 × 630)
+- Metadata: `index.html`
+- Full setup and cache-refresh notes: [docs/SOCIAL-PREVIEW.md](docs/SOCIAL-PREVIEW.md)
+
+Social platforms cache link previews. After deployment, use their sharing/debugging tools or share the URL in a fresh conversation to request a new preview. Some apps may take time to refresh cached data.
+
+## Features in this concept
+
+- Responsive navigation and section scrolling
+- Searchable menu with category filters
+- Dish detail modal
+- Cart with add/remove and quantity controls
+- Demo subtotal and estimated total
+- Demo checkout validation and local preview receipt
+- Gallery lightbox
+- Map and directions section
+- Contact action placeholders pending verified business details
+
+**Demo limitation:** The cart is a front-end demonstration. It does not submit real orders, connect to a restaurant order-management system, or process payments. Cart contents are stored in the visitor's browser.
 
 ## Technology
 
@@ -19,7 +44,7 @@ A responsive restaurant website concept created by **API Devs** to demonstrate a
 - Lenis smooth scrolling
 - Lucide icons
 
-## Local development
+## Run locally
 
 Requirements: Node.js compatible with the installed Vite version and npm.
 
@@ -34,54 +59,35 @@ Vite prints the local development URL in the terminal.
 
 | Command | Purpose |
 | --- | --- |
-| `npm run dev` | Start the development server |
+| `npm run dev` | Start the local development server |
 | `npm run build` | Create the production build in `dist/` |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run TypeScript type-checking with `tsc --noEmit` |
 
-## Demo functionality
+## Before an official launch
 
-- Responsive navigation and section scrolling
-- Menu search and category filters
-- Dish detail modal
-- Add/remove cart items and adjust quantities
-- Cart subtotal and estimated demo total
-- Demo checkout form validation and local preview receipt
-- Gallery lightbox
-- Google Maps directions link and embedded map
-- Contact actions show setup guidance until verified contact details are configured
+The restaurant owner or authorized manager must verify and approve:
 
-**No real orders are submitted and no payments are processed.** Cart contents are stored in the visitor's browser local storage.
+- Exact outlet address, map pin, opening hours and contact details
+- Current menu names, descriptions and prices
+- Restaurant story and any promotional or historical claims
+- Ownership/permission for logos, brand assets and photographs
+- WhatsApp, phone and social account destinations
+- Privacy, ordering, payment and fulfilment requirements
 
-## Content that must be verified before any official launch
-
-The menu, descriptions, prices, location wording, opening hours, photographs, restaurant story, and all contact/social details must be reviewed and approved by the restaurant owner or an authorized manager.
-
-- Prices are indicative demo values, not a confirmed current menu.
-- Food photography is illustrative and must not be represented as actual restaurant photography unless verified.
-- Phone, WhatsApp, Instagram, and Facebook actions are not connected to verified business accounts.
-- Confirm the exact outlet address and map pin with the business.
-- Replace or remove any descriptive claims that the restaurant has not approved.
-- Obtain permission to use the restaurant's name, branding, photographs, and publish a customer-facing official site.
+Do not treat the demo menu or illustrative food photography as verified business information.
 
 ## Deployment
 
-The Vercel project is connected to this GitHub repository and the `main` branch. A push to the connected branch should trigger a new deployment. Check the Vercel project dashboard for the latest build result and production alias.
+The Vercel project is connected to this GitHub repository and the `main` branch. A push to `main` should trigger a deployment. Confirm the latest deployment is **Ready** in the Vercel dashboard before presenting the updated version.
 
-## Manual QA checklist
+## Quick demo check
 
-Before presenting the demo, test on an actual phone and desktop browser:
+1. Open the production URL on a phone.
+2. Confirm the main page and food imagery load.
+3. Try menu search and category filters.
+4. Add an item to the cart and adjust its quantity.
+5. Open the gallery and map/directions section.
+6. Share the production URL in a messaging app and confirm the preview appears.
 
-1. Open the live URL and confirm the page loads.
-2. Check the navigation links and mobile menu.
-3. Scroll through every section and confirm images load.
-4. Search the menu and test every category filter.
-5. Open and close a dish detail modal.
-6. Add several items to the cart; change quantities and remove items.
-7. Confirm the displayed totals update correctly.
-8. Complete the demo checkout preview and verify the demo-only notice is visible.
-9. Open the gallery lightbox and navigate between images.
-10. Test the Google Maps link, copy-address action, and contact placeholders.
-11. Refresh the page and confirm there are no broken assets or unexpected errors.
-
-A successful Vercel deployment confirms the deployment process completed; it does not replace this browser-based functional QA.
+See [docs/DEMO-CHECKLIST.md](docs/DEMO-CHECKLIST.md) for the short presentation checklist.
