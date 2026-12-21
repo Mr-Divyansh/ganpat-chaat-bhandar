@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saffron: #D9531E;
+  --color-saffron-dark: #B54114;
+  --color-chilli: #B42E16;
+  --color-tandoor: #7F2110;
+  --color-turmeric: #C98A2C;
+  --color-cream: #FAF2E3;
+  --color-cream-deep: #F2E4CE;
+  --color-charcoal: #171310;
+  --color-charcoal-soft: #231C17;
+  --color-forest: #1F4A34;
+  --color-forest-light: #2A6044;
+  --color-gold: #D4A359;
+  --color-gold-soft: #E9CFA0;
+
+  --font-display: "Fraunces", "Noto Sans Devanagari", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    scroll-padding-top: 84px;
+    overflow-x: clip;
+  }
+
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Clean warm flat paper surfaces — zero synthetic AI dot grids */
+.editorial-grain {
+  background-color: #FAF2E3;
+}
+
+.dark-grain {
+  background-color: #171310;
+}
+
+.spice-surface {
+  background-color: #171310;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.marquee-track-reverse {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll-reverse 36s linear infinite;
+}
+
+.marquee-track:hover,
+.marquee-track-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle photo sheen on hover without layout thrash */
+.card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 32%,
+    rgba(255, 248, 237, 0.14) 50%,
+    transparent 68%
+  );
+  transform: translate3d(-120%, 0, 0);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.group:hover .card-sheen::after {
+  transform: translate3d(120%, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .marquee-track-reverse {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
