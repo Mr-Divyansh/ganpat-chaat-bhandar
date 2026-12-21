@@ -10,7 +10,7 @@ interface LocationsReviewsSectionProps {
 export function LocationsReviewsSection(_props: LocationsReviewsSectionProps) {
   const [copied, setCopied] = useState(false);
 
-  const handleCopyArea / Address = async () => {
+  const handleCopyAddress = async () => {
     const text = `Ganpat Chaat Bhandar — ${RESTAURANT_INFO.addressDisplay}`;
     try {
       await navigator.clipboard.writeText(text);
