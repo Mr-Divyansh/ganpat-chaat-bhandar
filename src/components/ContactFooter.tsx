@@ -18,7 +18,7 @@ export function ContactFooter({
     }
     onPlaceholderAction(
       'Direct Phone Number',
-      'Check our official Google Maps listing for the latest verified phone number and live counter timings.',
+      'The official phone number and counter timings are pending confirmation from restaurant management.',
     );
   };
 
@@ -33,7 +33,7 @@ export function ContactFooter({
     }
     onPlaceholderAction(
       'WhatsApp Connect',
-      'Direct WhatsApp ordering can be enabled instantly once the restaurant shares its official WhatsApp Business number.',
+      'The official WhatsApp contact is pending confirmation from restaurant management.',
     );
   };
 
@@ -140,8 +140,8 @@ export function ContactFooter({
               <ul className="space-y-2.5 text-sm text-[#FAF2E3]/75">
                 {[
                   { id: 'home', label: 'Home' },
-                  { id: 'story', label: 'Our Story' },
-                  { id: 'specialities', label: 'Popular Plates' },
+                  { id: 'story', label: 'About This Demo' },
+                  { id: 'specialities', label: 'Menu Highlights' },
                   { id: 'menu', label: 'Full Menu' },
                   { id: 'gallery', label: 'Gallery' },
                   { id: 'locations', label: 'Location & Map' },
@@ -168,7 +168,7 @@ export function ContactFooter({
               </p>
               <div className="flex flex-col items-start gap-2.5 text-sm text-[#FAF2E3]/75">
                 <a
-                  href={RESTAURANT_INFO.verifiedMapsUrl}
+                  href={RESTAURANT_INFO.mapsListingUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 hover:text-[#D9531E] transition-colors"
@@ -201,7 +201,7 @@ export function ContactFooter({
           </div>
 
           <div className="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#FAF2E3]/55">
-            <p>© {new Date().getFullYear()} {RESTAURANT_INFO.name} · {RESTAURANT_INFO.cityLabel}</p>
+            <p>Concept demo for {RESTAURANT_INFO.name} · {RESTAURANT_INFO.cityLabel}</p>
             <p>Website by {RESTAURANT_INFO.preparedBy}</p>
           </div>
         </div>
