@@ -39,24 +39,18 @@ export function StorySection() {
             </h2>
 
             <p className="text-[15px] sm:text-base leading-[1.78] text-[#171310]/82 max-w-[52ch]">
-              Right along GT Road in {RESTAURANT_INFO.cityLabel},{' '}
-              {RESTAURANT_INFO.name} serves plates built on straightforward
-              balance — sharp mint-green pani, sweet-tart tamarind saunth, cold
-              whisked curd, and hot iron-tawa aloo tikki finished the moment you
-              order.
+              This section demonstrates how {RESTAURANT_INFO.name} could present its food and menu online. The copy, dishes and imagery are illustrative and should be reviewed by the restaurant before launch.
             </p>
 
             <p className="text-[15px] leading-[1.75] text-[#171310]/72 max-w-[52ch]">
-              Come in for a quick plate of golgappe or stay through the evening
-              with butter pav bhaji, crisp masala dosa, hot momos, and chilled
-              sweet lassi.
+              The sample menu includes chaat, South Indian dishes, momos, sweets and beverages. Actual availability and prices must be confirmed with management.
             </p>
 
             <div className="pt-6 border-t border-[#171310]/15 grid grid-cols-3 gap-6">
               {[
                 { value: '7', label: 'Menu sections' },
-                { value: '100%', label: 'Pure vegetarian' },
-                { value: 'GT Road', label: 'Bannadevi, Aligarh' },
+                { value: 'Sample', label: 'Menu content' },
+                { value: 'Demo', label: 'Website concept' },
               ].map((stat, idx) => (
                 <motion.div
                   key={stat.label}
