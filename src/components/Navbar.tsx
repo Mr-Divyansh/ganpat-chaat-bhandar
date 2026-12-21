@@ -10,8 +10,8 @@ interface NavLinkItem {
 
 const NAV_LINKS: NavLinkItem[] = [
   { id: 'home', label: 'Home' },
-  { id: 'story', label: 'Our Story' },
-  { id: 'specialities', label: 'Specialities' },
+  { id: 'story', label: 'About This Demo' },
+  { id: 'specialities', label: 'Menu Highlights' },
   { id: 'menu', label: 'Menu' },
   { id: 'gallery', label: 'Gallery' },
   { id: 'locations', label: 'Locations' },
@@ -271,7 +271,7 @@ export function Navbar({
                   See the Menu
                 </button>
                 <p className="text-xs text-[#FAF2E3]/60 text-center">
-                  बन्नादेवी, अलीगढ़ · GT Road
+                  बन्नादेवी, अलीगढ़
                 </p>
               </div>
             </motion.aside>
