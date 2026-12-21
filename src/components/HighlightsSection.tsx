@@ -14,11 +14,10 @@ export function HighlightsSection() {
             className="lg:col-span-4 space-y-4"
           >
             <h2 className="font-display text-[clamp(2.1rem,3.8vw,3.15rem)] font-medium leading-[1.08] tracking-[-0.02em] text-[#FAF2E3] text-balance">
-              How We <span className="italic text-[#D9531E]">Plate It.</span>
+              Explore the{' '}<span className="italic text-[#D9531E]">Menu.</span>
             </h2>
             <p className="text-sm leading-relaxed text-[#FAF2E3]/70 max-w-xs">
-              Simple rules from the prep counter to the serving leaf — every
-              evening in Bannadevi.
+              Sample categories and menu content for this website concept; final details require owner approval.
             </p>
           </motion.div>
 
