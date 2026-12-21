@@ -8,29 +8,29 @@ export const RESTAURANT_INFO = {
   shortName: 'Ganpat',
   tagline: 'The Taste of Tradition.',
   supportingLine:
-    'Freshly crushed golgappe, hot tawa aloo tikki, crisp raj kachori and comforting evening plates in Bannadevi.',
+    'An interactive restaurant website concept with a sample digital menu for review.',
   cityLabel: 'Bannadevi, Aligarh',
   regionLabel: 'Uttar Pradesh, India',
   preparedBy: 'API Devs',
-  addressDisplay: 'Ganpat Chaat Bhandar, Bannadevi, Aligarh, Uttar Pradesh',
-  coordinatesDisplay: '27.8978° N, 78.0584° E',
-  phoneDisplay: 'Available at the counter & Google listing',
-  whatsappDisplay: 'Direct messaging setup ready',
-  hoursDisplay: 'Open daily — check Google Maps for live hours',
+  addressDisplay: 'Bannadevi, Aligarh, Uttar Pradesh, India — exact outlet address pending confirmation',
+  coordinatesDisplay: '',
+  phoneDisplay: 'Contact details pending confirmation',
+  whatsappDisplay: 'Official WhatsApp contact pending confirmation',
+  hoursDisplay: 'Opening hours pending confirmation',
   verifiedPhoneHref: '',
   verifiedWhatsappNumber: '',
-  verifiedMapsUrl:
+  mapsListingUrl:
     'https://www.google.co.in/maps/place/Ganpat+Chaat+Bhandar+Bannadevi/@27.8978262,78.0558731,17z/data=!3m1!4b1!4m6!3m5!1s0x3974a50007114265:0x302567e6bb9a86bf!8m2!3d27.8978262!4d78.058448!16s%2Fg%2F11y8n0638x!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
   mapsEmbedUrl:
     'https://maps.google.com/maps?q=27.8978262,78.058448+(Ganpat+Chaat+Bhandar+Bannadevi)&hl=en&z=17&output=embed',
   verifiedInstagramUrl: '',
   verifiedFacebookUrl: '',
   storySubtitle:
-    'Crisp puris, cold dahi, tamarind saunth and roasted spices finished right before serving on GT Road.',
+    'Illustrative food imagery and sample menu presentation — final details require restaurant approval.',
   priceDisclaimer:
-    'Indicative menu prices shown here — please check the counter board for latest daily rates.',
+    'Sample prices for demonstration only. Confirm every item and price with the restaurant before launch.',
   imageryDisclaimer:
-    'Dish photography depicting our core chaat, South Indian, momos, Indo-Chinese, sweets and drinks.',
+    'Illustrative food photography for this concept demo; replace with restaurant-approved photos before launch.',
 } as const;
 
 export const IMAGE_ASSETS = {
@@ -401,27 +401,27 @@ export const SIGNATURE_DISHES: MenuItem[] = SIGNATURE_IDS.map(
 export const BRAND_HIGHLIGHTS = [
   {
     number: '01',
-    title: 'Chutneys Made Daily',
+    title: 'Chaat & Golgappe',
     description:
-      'Tamarind saunth with a clean sweet-sour bite, sharp mint-coriander pani, and fresh roasted jeera prepared for the evening rush.',
+      'A sample category for exploring chaat dishes and digital menu presentation.',
   },
   {
     number: '02',
-    title: 'Plated to Order',
+    title: 'South Indian',
     description:
-      'Golgappe stay crisp till they hit your hand. Aloo tikki comes off the iron tawa golden on both edges, never pre-sogged.',
+      'A sample category for dosa and idli items; confirm the actual outlet menu before launch.',
   },
   {
     number: '03',
-    title: 'Chaat to Hot Momos',
+    title: 'Momos & Chinese',
     description:
-      'Start with raj kachori or dahi bhalla, then share butter pav bhaji, masala dosa, wok-tossed chowmein, or steamed momos.',
+      'A sample category showing how different food sections can be browsed online.',
   },
   {
     number: '04',
-    title: 'Proper Cool Finishes',
+    title: 'Sweets & Beverages',
     description:
-      'Wash down the chilli with cold frothy chaas, thick sweet lassi, warm gulab jamun, or saffron-soaked rasmalai.',
+      'A sample category for desserts and drinks, with all menu details pending approval.',
   },
 ] as const;
 
