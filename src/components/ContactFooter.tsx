@@ -63,14 +63,12 @@ export function ContactFooter({
                 <span className="italic text-[#E9CFA0]">Evening.</span>
               </h2>
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#FAF2E3]/84 max-w-xl">
-                Craving crisp golgappe, hot aloo tikki, or a plate of butter pav
-                bhaji? Drop by {RESTAURANT_INFO.name} on GT Road in{' '}
-                {RESTAURANT_INFO.cityLabel}.
+                Explore the sample digital menu and concept website for {RESTAURANT_INFO.name} in {RESTAURANT_INFO.cityLabel}.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href={RESTAURANT_INFO.verifiedMapsUrl}
+                  href={RESTAURANT_INFO.mapsListingUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 h-12 px-6 bg-[#D9531E] text-[#FAF2E3] text-sm font-semibold hover:bg-[#B54114] transition-colors"
@@ -103,9 +101,6 @@ export function ContactFooter({
                   Address
                 </p>
                 <p className="mt-1 text-[#FAF2E3]/90">{RESTAURANT_INFO.addressDisplay}</p>
-                <p className="mt-0.5 text-xs text-[#E9CFA0]/80 tabular-nums">
-                  {RESTAURANT_INFO.coordinatesDisplay}
-                </p>
               </div>
               <div>
                 <p className="text-[11px] font-semibold tracking-[0.16em] uppercase text-[#E9CFA0]">
@@ -134,8 +129,7 @@ export function ContactFooter({
                 {RESTAURANT_INFO.tagline}
               </p>
               <p className="text-xs leading-relaxed text-[#FAF2E3]/68 max-w-sm">
-                Pure vegetarian chaat, golgappe, South Indian staples, momos and
-                sweets on GT Road in {RESTAURANT_INFO.cityLabel}.
+                A restaurant website concept by API Devs. Business details, menu and prices are pending owner approval.
               </p>
             </div>
 
@@ -179,7 +173,7 @@ export function ContactFooter({
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 hover:text-[#D9531E] transition-colors"
                 >
-                  <span>Google Maps Location</span>
+                  <span>Draft Google Maps Reference</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
                 <button
