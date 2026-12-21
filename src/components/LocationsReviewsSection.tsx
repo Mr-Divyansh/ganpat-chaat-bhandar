@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, Clock, Copy, ExternalLink, MapPin } from 'lucide-react';
+import { Check, Clock, Copy, ExternalLink, MapPin, Navigation } from 'lucide-react';
 import { RESTAURANT_INFO } from '../data/restaurantData';
 
 interface LocationsReviewsSectionProps {
@@ -108,7 +108,7 @@ export function LocationsReviewsSection(_props: LocationsReviewsSectionProps) {
 
               <div className="flex flex-col sm:flex-row gap-3">
                 <a
-                  href={RESTAURANT_INFO.verifiedMapsUrl}
+                  href={RESTAURANT_INFO.mapsListingUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 h-12 bg-[#171310] text-[#FAF2E3] text-sm font-semibold tracking-wide inline-flex items-center justify-center gap-2 hover:bg-[#B42E16] transition-colors"
