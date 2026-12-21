@@ -83,7 +83,7 @@ export function HeroSection({
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="text-xs sm:text-sm font-medium text-[#E9CFA0] tracking-wide flex flex-wrap items-center gap-x-2.5 gap-y-1"
           >
-            <span className="font-semibold text-[#D4A359]">बन्नादेवी, अलीगढ़</span>
+            <span className="font-semibold text-[#D4A359]">CONCEPT DEMO BY API DEVS</span>
             <span aria-hidden="true" className="text-[#FAF2E3]/35">|</span>
             <span className="text-[#FAF2E3]/80">{RESTAURANT_INFO.regionLabel}</span>
           </motion.p>
