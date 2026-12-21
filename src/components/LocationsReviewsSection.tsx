@@ -153,7 +153,7 @@ export function LocationsReviewsSection(_props: LocationsReviewsSectionProps) {
                 allowFullScreen
               />
               <a
-                href={RESTAURANT_INFO.verifiedMapsUrl}
+                href={RESTAURANT_INFO.mapsListingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="absolute top-3 right-3 z-10 inline-flex items-center gap-2 bg-[#171310]/92 text-[#FAF2E3] px-3.5 py-2 text-xs font-semibold tracking-wide hover:bg-[#D9531E] transition-colors border border-[#D4A359]/35"
@@ -189,7 +189,7 @@ export function LocationsReviewsSection(_props: LocationsReviewsSectionProps) {
 
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
               <a
-                href={RESTAURANT_INFO.verifiedMapsUrl}
+                href={RESTAURANT_INFO.mapsListingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 h-12 px-7 bg-[#D9531E] text-[#FAF2E3] text-sm font-semibold tracking-wide hover:bg-[#B54114] transition-colors whitespace-nowrap"
@@ -198,7 +198,7 @@ export function LocationsReviewsSection(_props: LocationsReviewsSectionProps) {
                 <ExternalLink className="w-4 h-4" />
               </a>
               <a
-                href={RESTAURANT_INFO.verifiedMapsUrl}
+                href={RESTAURANT_INFO.mapsListingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 h-12 px-7 border border-[#FAF2E3]/30 text-[#E9CFA0] text-sm font-medium hover:bg-[#FAF2E3] hover:text-[#171310] transition-colors whitespace-nowrap"
